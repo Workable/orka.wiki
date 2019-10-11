@@ -4,7 +4,7 @@ Orka internally uses log4js to log messages and riviere to log http traffic. Bot
 
 ## Development
 
-In development environment default log format is set to simple in order to make it easier for debugging
+In development environment default log format is set to simple in order to make it easier for debugging.
 
 ## Staging - Production
 
