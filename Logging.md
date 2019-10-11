@@ -8,7 +8,7 @@ In development environment default log format is set to simple in order to make 
 
 ## Staging - Production
 
-On staging and production environments, default log is json because we push all logs to Google Stackdriver (json provided is fully compatible). 
+On staging and production environments, default log format is json because we push all logs to Google Stackdriver (json provided is fully compatible). 
 In order to make debugging on these environments easier a tool is created to replace stern usage because json strings are difficult to read. This tool internally uses stern to read logs and fx to transform them in a human readable string. In order to install it, just run the following in your terminal:
 
 ```
